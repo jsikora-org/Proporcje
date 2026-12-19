@@ -25,3 +25,8 @@ Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To u
 ## Further help
 
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+## Deployment
+
+Push na `main` → GitHub Actions (self-hosted runner w jsikora-org) buduje obraz do GHCR
+i wdraża na k3s (`deployment/k8s`, namespace `proporcje`, VIP `192.168.0.81:5593`).
